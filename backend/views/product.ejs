@@ -1,0 +1,15 @@
+<h3>Add New Product</h3>
+
+<form action="/product/createProduct" method="POST"  enctype="multipart/form-data" >
+    <input type="text" name="name" value="" placeholder="Enter product Name" />
+    <input type="number" name="price" value="0" placeholder="Enter Price" />
+    <input type="number" name="disPercent" value="0" placeholder="Enter Discount " />   
+    <label for="category">Choose a category:</label>
+        <select name="category" id="category">
+            <option value="1">Men</option>
+            <option value="2">Women</option>
+            <option value="3">Kids</option>
+        </select>    
+    <input type="file" name="image" />
+    <button>Submit</button>
+</form>
